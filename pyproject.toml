@@ -1,0 +1,21 @@
+[project]
+name = "video"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "JD Lester", email = "jd8lester@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "av>=19.1.0",
+    "ffmpeg>=1.4",
+    "python-vlc>=3.0.21203",
+]
+
+[project.scripts]
+video = "video:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
